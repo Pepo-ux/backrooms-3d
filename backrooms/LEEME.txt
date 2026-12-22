@@ -1,0 +1,18 @@
+BACKROOMS 3D
+============
+Si recibiste Backrooms3D.exe, es la misma version en un solo archivo.
+JUGAR
+- Windows: doble clic en JUGAR.bat
+- Mac / Linux: ejecuta ./jugar.sh (o abre index.html a mano)
+La primera vez descarga three.js y peerjs y los guarda junto al juego; despues funciona sin internet salvo para el multijugador.
+
+CONTROLES
+WASD mover | Shift correr | Raton mirar | F o 1 linterna | 2 escopeta (clic dispara, R recarga) | 3 platano (cura) | M musica | Esc pausa
+
+MULTIJUGADOR
+- Uno pulsa CREAR SALA y comparte el codigo de 4 letras.
+- Los demas abren el juego, escriben el codigo y pulsan UNIRSE.
+- Todos deben tener esta misma carpeta del juego y estar conectados a internet.
+- Es P2P (WebRTC): los jugadores se conectan directamente; el servidor solo empareja. El anfitrion (quien crea) simula a los monstruos.
+- El anfitrion (quien crea) simula a los monstruos; si se va, la sala se cierra.
+- No es un .exe nativo: es un juego web local con lanzadores.
